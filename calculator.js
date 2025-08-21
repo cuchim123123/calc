@@ -11,7 +11,7 @@ function operate(num1, num2, op){
                 const msg = document.querySelector(".msg");
                 msg.textContent = "Nigga what was that math??"
                 msg.style.color = "red";
-                return 0;
+                return "Nigga no";
             }
             return divide(num1, num2);
         default:
